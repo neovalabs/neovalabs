@@ -1,11 +1,12 @@
 <p align="center">
-  <a href="https://neova.app/tools"><img src="img/banner.png" width="100%" alt="Neova Labs: 57 free SEO tools"></a>
+  <a href="https://neova.app/tools"><img src="img/banner.png" width="100%" alt="Neova Labs: 65 free SEO tools"></a>
 </p>
 
-We make [Neova](https://neova.app), which crawls your site and shows you what to fix first. These tools are free: 42 work in your browser, 15 are Python scripts, and you don't need an account.
+We make [Neova](https://neova.app), which crawls your site and shows you what to fix first. These tools are free: 50 work in your browser, 15 are Python scripts, and you don't need an account.
 
 <p align="center">
-  <a href="https://neova.app/tools#check"><picture><source media="(prefers-color-scheme: dark)" srcset="img/check-dark.png"><img src="img/check-light.png" width="270" alt="Checkers: 5 tools"></picture></a>
+  <a href="https://neova.app/tools#check"><picture><source media="(prefers-color-scheme: dark)" srcset="img/check-dark.png"><img src="img/check-light.png" width="270" alt="Page Checkers: 6 tools"></picture></a>
+  <a href="https://neova.app/tools#crawl"><picture><source media="(prefers-color-scheme: dark)" srcset="img/crawl-dark.png"><img src="img/crawl-light.png" width="270" alt="Crawling and Indexing: 7 tools"></picture></a>
   <a href="https://neova.app/tools#content"><picture><source media="(prefers-color-scheme: dark)" srcset="img/content-dark.png"><img src="img/content-light.png" width="270" alt="Content Checkers: 6 tools"></picture></a>
   <a href="https://neova.app/tools#see"><picture><source media="(prefers-color-scheme: dark)" srcset="img/see-dark.png"><img src="img/see-light.png" width="270" alt="Previews: 2 tools"></picture></a>
   <a href="https://neova.app/tools#tags"><picture><source media="(prefers-color-scheme: dark)" srcset="img/tags-dark.png"><img src="img/tags-light.png" width="270" alt="Tag Generators: 6 tools"></picture></a>
@@ -22,7 +23,8 @@ Open them at [neova.app/tools](https://neova.app/tools), or take the code from [
 
 | Group | Tools |
 |---|---|
-| **Checkers** | [Redirect Checker](https://neova.app/tools/redirect-checker) · [HTTP Header Checker](https://neova.app/tools/http-header-checker) · [AI Crawler Checker](https://neova.app/tools/ai-crawler-checker) · [Heading Checker](https://neova.app/tools/heading-checker) · [Google Update Checker](https://neova.app/tools/google-update-checker) |
+| **Page Checkers** | [Meta Tag and Open Graph Checker](https://neova.app/tools/meta-tag-checker) · [Redirect Checker](https://neova.app/tools/redirect-checker) · [HTTP Header Checker](https://neova.app/tools/http-header-checker) · [Schema Validator](https://neova.app/tools/schema-validator) · [Hreflang Checker](https://neova.app/tools/hreflang-checker) · [Heading Checker](https://neova.app/tools/heading-checker) |
+| **Crawling and Indexing** | [Noindex and Canonical Checker](https://neova.app/tools/noindex-checker) · [Robots.txt Tester](https://neova.app/tools/robots-txt-tester) · [AI Crawler Checker](https://neova.app/tools/ai-crawler-checker) · [XML Sitemap Checker](https://neova.app/tools/sitemap-checker) · [llms.txt Checker](https://neova.app/tools/llms-txt-checker) · [Log File Analyzer](https://neova.app/tools/log-file-analyzer) · [Google Update Checker](https://neova.app/tools/google-update-checker) |
 | **Content Checkers** | [AI Content Readiness Checker](https://neova.app/tools/ai-content-readiness) · [Content Gap Finder](https://neova.app/tools/content-gap-finder) · [Entity Clarity Checker](https://neova.app/tools/entity-clarity-checker) · [Reading Level Checker](https://neova.app/tools/reading-level-checker) · [Keyword Density Checker](https://neova.app/tools/keyword-density-checker) · [Word Counter](https://neova.app/tools/word-counter) |
 | **Previews** | [Google Result Preview](https://neova.app/tools/serp-preview) · [Social Media Link Preview](https://neova.app/tools/social-preview) |
 | **Tag Generators** | [Meta Tag Generator](https://neova.app/tools/meta-tag-generator) · [Canonical Tag Generator](https://neova.app/tools/canonical-tag-generator) · [Meta Robots Tag Generator](https://neova.app/tools/meta-robots-generator) · [Hreflang Generator](https://neova.app/tools/hreflang-generator) · [Open Graph Generator](https://neova.app/tools/open-graph-generator) · [X Card Generator](https://neova.app/tools/twitter-card-generator) |
